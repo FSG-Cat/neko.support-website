@@ -17,3 +17,8 @@ food:
   label: Food
   permalink: /food
   description: Food related posts.
+
+draupnir:
+  label: The Draupnir Project
+  permalink: /draupnir
+  description: Posts related to The Draupnir Project.
